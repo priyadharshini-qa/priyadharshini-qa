@@ -63,6 +63,7 @@ Building a scalable, maintainable test automation framework using Java, Selenium
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Eclipse IDE](https://img.shields.io/badge/Eclipse_IDE-2C2255?style=flat&logo=eclipseide&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![Qtest](https://img.shields.io/badge/Qtest-0052CC?style=flat&logo=Qtest&logoColor=white)
 
 ---
 
