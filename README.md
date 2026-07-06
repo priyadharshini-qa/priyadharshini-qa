@@ -3,7 +3,7 @@
 <h3 align="center">Hi there! 👋 I'm Priya,</h3>
 
 <h4 align="center">
-  🚀 Exploring QA & AI powered Testing roles 🔹 6+ years of experience in <strong>Quality Assurance & Selenium Automation</strong> 🔹 Skilled in <strong>Java, Selenium, Functional & Database Testing, CI/CD</strong> 🔹 Passionate about <strong>Agile Methodologies</strong> and <strong>AI powered Testing.</strong>
+  🚀 Exploring QA & AI assisted Testing roles 🔹 6+ years of experience in <strong>Quality Assurance & Selenium Automation</strong> 🔹 Skilled in <strong>Java, Selenium, Functional & Database Testing, CI/CD</strong> 🔹 Passionate about <strong>Agile Methodologies</strong> and <strong>AI powered Testing.</strong>
 </h4>
 
 <h5 align="center"><i>Step into my GitHub — explore my projects and contributions, focused on building, testing, and improving software with quality at every step. Help in shaping a reliable, well-tested solutions 🚀</i></h5>
